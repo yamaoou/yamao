@@ -1,0 +1,110 @@
+.page {
+  min-height: 100vh;
+  background: white;
+  color: #111;
+
+  padding: 60px 100px;
+  padding-right: 140px;
+}
+
+.page-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+
+  margin-bottom: 80px;
+}
+
+.page-logo {
+  color: #111;
+  text-decoration: none;
+
+  font-size: 42px;
+  font-weight: 400;
+  letter-spacing: 7px;
+}
+
+.page-header h1 {
+  margin: 0;
+
+  font-size: 55px;
+  font-weight: 400;
+  letter-spacing: 4px;
+}
+
+.page-header p {
+  margin: 5px 0 0;
+
+  font-size: 11px;
+  letter-spacing: 3px;
+  color: #777;
+}
+
+.page-content {
+  max-width: 1300px;
+  margin: auto;
+}
+.gallery video {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.gallery img {
+  cursor: pointer;
+}
+
+
+/* IMAGEM ABERTA */
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+
+  background: rgba(0, 0, 0, 0.9);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 40px;
+
+  z-index: 9999;
+
+  cursor: zoom-out;
+}
+
+
+/* IMAGEM GRANDE */
+
+.lightbox img {
+  max-width: 90vw;
+  max-height: 90vh;
+
+  width: auto;
+  height: auto;
+
+  object-fit: contain;
+
+  cursor: default;
+}
+
+
+/* BOTÃO FECHAR */
+
+.lightbox-close {
+  position: absolute;
+
+  top: 15px;
+  right: 25px;
+
+  background: none;
+  border: none;
+
+  color: white;
+
+  font-size: 42px;
+
+  cursor: pointer;
+
+  z-index: 10000;
+}

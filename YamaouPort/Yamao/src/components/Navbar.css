@@ -1,0 +1,39 @@
+nav {
+  position: fixed;
+  left: 0;
+  top: 0;
+
+  width: 60px;
+  height: 100vh;
+
+  background: #050505;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 35px;
+
+  z-index: 1000;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+
+  font-size: 12px;
+  letter-spacing: 2px;
+
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #888;
+}
+main {
+  margin-left: 100px;
+  padding: 30px;
+}
