@@ -44,13 +44,32 @@
   max-width: 1300px;
   margin: auto;
 }
+
+/* GALLERY — usada por Design, Concepts, Lore, Worldbuilding etc. */
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  align-items: start;
+}
+
 .gallery video {
   width: 100%;
   height: auto;
   display: block;
 }
+
 .gallery img {
+  width: 100%;
+  display: block;
+  object-fit: cover;
   cursor: pointer;
+  transition: 0.3s;
+}
+
+.gallery img:hover {
+  transform: scale(1.02);
 }
 
 
@@ -107,4 +126,55 @@
   cursor: pointer;
 
   z-index: 10000;
+}
+
+
+/* ====== RESPONSIVO ====== */
+
+@media (max-width: 900px) {
+
+  .page {
+    padding: 30px;
+  }
+
+  .page-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+
+    margin-bottom: 40px;
+  }
+
+  .page-logo {
+    font-size: clamp(20px, 6vw, 42px);
+    letter-spacing: 3px;
+  }
+
+  .page-header h1 {
+    font-size: clamp(28px, 9vw, 55px);
+    letter-spacing: 2px;
+  }
+}
+
+@media (max-width: 600px) {
+  .gallery {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .lightbox {
+    padding: 15px;
+  }
+
+  .lightbox-close {
+    top: 8px;
+    right: 12px;
+    font-size: 34px;
+  }
+}
+
+@media (max-width: 400px) {
+  .gallery {
+    grid-template-columns: 1fr;
+  }
 }
