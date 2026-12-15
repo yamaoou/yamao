@@ -8,7 +8,7 @@ function Worldbuilding() {
     >
 
       <div className="gallery">
-        <img src="/images/world1.jpg" />
+        <img src="/images/esboço.jpg" />
         <img src="/images/world2.jpg" />
         <img src="/images/world3.jpg" />
       </div>
